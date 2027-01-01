@@ -30,11 +30,11 @@ Backend-focused full-stack developer building reliable distributed systems and A
 
 **Jaeger (CNCF)**
 - Replaced obsolete Helm chart URLs and stale master-branch links across 40+ files of the v2 docs ([#1122](https://github.com/jaegertracing/documentation/pull/1122), merged)
-- Fixed a timer and `requestAnimationFrame` leak in `AccordionEvents` and added Vitest coverage ([#4062](https://github.com/jaegertracing/jaeger-ui/pull/4062), under review)
+- Fixed a timer and `requestAnimationFrame` leak in `AccordionEvents` and added Vitest coverage ([#4062](https://github.com/jaegertracing/jaeger-ui/pull/4062), merged)
 
 ## Tech Stack
 
-**Languages:** TypeScript, JavaScript, C++, Java, Python
+**Languages:** TypeScript, JavaScript, C++, Python, Java
 **Backend & Frameworks:** Node.js, Fastify, Express, FastAPI, React, Socket.IO
 **Databases & ORMs:** PostgreSQL, MongoDB, MySQL, Redis, Drizzle ORM
 **Testing & DevOps:** Docker, GitHub Actions, Git, Vitest, Jest, k6, AWS S3, Vercel, Render
